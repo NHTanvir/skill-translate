@@ -1,0 +1,13 @@
+{
+  "name": "skill-translate",
+  "owner": { "name": "NHTanvir" },
+  "plugins": [
+    {
+      "name": "skill-translate",
+      "source": "./",
+      "description": "Translate whole EPUB, DOCX and Markdown books with subagents and keep the original layout.",
+      "version": "0.1.0",
+      "skills": ["./"]
+    }
+  ]
+}
